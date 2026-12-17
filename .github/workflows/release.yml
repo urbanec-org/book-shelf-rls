@@ -12,7 +12,7 @@ name: Release APK
 # Started from the private repository (its workflow "Dispatch release") or by hand. After the release is created
 # here, "Publish release" is started in urbanec-org/book-shelf: it tags the built commit and keeps a copy.
 #
-# Secrets: SHELF_RLS_TOKEN (one fine-grained token for urbanec-org/book-shelf only: Contents: read-only to get the code,
+# Secrets: SHELF_RLS_TOKEN (the one fine-grained token of both repos (urbanec-org/book-shelf, book-shelf-rls): Contents: read-only to get the code,
 # Actions: read and write to start "Publish release"; it cannot change code),
 # ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD.
 
