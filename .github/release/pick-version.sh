@@ -2,7 +2,7 @@
 # Picks the version of this release: pick-version.sh <checkout of the app's code>
 #
 # The numbering itself is done by the app's own .github/release/version.sh (YYYY.MM.N, from git tags).
-# Releases published here have no tag in the private repository (SOURCE_TOKEN is read-only), so the newest
+# Releases published here have no tag in the private repository (SHELF_RLS_TOKEN has read-only access to the code), so the newest
 # one is first added to the local checkout as a tag on the commit it was built from (source-commit.txt).
 #
 # Sets VERSION, VERSION_CODE and SOURCE_COMMIT for the next steps and writes $RUNNER_TEMP/release-notes.md.
