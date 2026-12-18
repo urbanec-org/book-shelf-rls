@@ -75,6 +75,8 @@ jobs:
           ref: master
           token: ${{ secrets.SHELF_RLS_TOKEN }}
           path: source
+          # Shared core (shelf-app-core) is a private submodule: the token needs read access to it as well.
+          submodules: true
           # Full history and tags: the version number and the release notes come from them.
           fetch-depth: 0
           persist-credentials: false
